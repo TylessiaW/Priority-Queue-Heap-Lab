@@ -36,7 +36,6 @@ public class MaxHeap<T extends Comparable<? super T>> extends AbstractHeap<T> {
             T rightChild = getRightChild(idx);
             int swapIdx = -1;
 
-            // If current node has both left and right child
             if (leftChild != null && rightChild != null) {
                 int result = leftChild.compareTo(rightChild);
 
@@ -51,8 +50,6 @@ public class MaxHeap<T extends Comparable<? super T>> extends AbstractHeap<T> {
                         swapIdx = idx * 2 + 1;
                     }
                 }
-
-            // If current node has only a left child
             } else if (leftChild != null) {
                 int result = leftChild.compareTo(currentObj);
                 if (result > 0) {

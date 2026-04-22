@@ -1,6 +1,6 @@
 package ds.heap;
 
-public class MaxHeap <T extends Comparable<? super T>> extends AbstractHeap<T> {
+public class MinHeap<T extends Comparable<? super T>> extends AbstractHeap<T> {
 
         @Override
     protected void reheapUp(int idx) {

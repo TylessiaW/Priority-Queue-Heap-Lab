@@ -2,7 +2,7 @@ package ds.heap;
 
 import java.util.ArrayList;
 
-public abstract class AbstractHeap<T extends Comparable<T>> {
+public abstract class AbstractHeap<T extends Comparable<? super T>> {
 
     protected ArrayList<T> heap;
 
